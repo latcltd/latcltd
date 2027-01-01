@@ -420,8 +420,8 @@ summary{list-style:none}
  <ul class="ticks rowmore"><li data-i18n="feat.f6d1">Steps shown live: sent, received, preparing, ready, served, paid.</li><li data-i18n="feat.f6d2">Call the waiter or ask for the bill from the phone.</li><li data-i18n="feat.f6d3">Orders go to the right station: kitchen, bar or coffee.</li><li data-i18n="feat.f6d4">Staff get a sound alert for every new order and request.</li></ul>
 </details>
 <details class="row">
- <summary><span class="num">07</span><span class="rowtext"><span class="rowtitle" data-i18n="feat.f7">Receipts that can't be faked</span><span class="rowsub" data-i18n="feat.f7t">Every receipt carries a "Check this receipt" QR code that anyone can scan to confirm it is genuine.</span></span><span class="plus" aria-hidden="true">+</span></summary>
- <ul class="ticks rowmore"><li data-i18n="feat.f7d1">Each receipt has its own number, in an unbroken sequence per business.</li><li data-i18n="feat.f7d2">Scanning the QR opens a page confirming the receipt, its number and its items.</li><li data-i18n="feat.f7d3">Cancelled receipts stay visible with who, when and why.</li><li data-i18n="feat.f7d4">Customers' phone numbers are masked on printed receipts.</li></ul>
+ <summary><span class="num">07</span><span class="rowtext"><span class="rowtitle" data-i18n="feat.f7">Receipts that can't be faked</span><span class="rowsub" data-i18n="feat.f7t">Every receipt can be checked: the RRA QR code on EBM receipts, or our "Check this receipt" QR code on the others.</span></span><span class="plus" aria-hidden="true">+</span></summary>
+ <ul class="ticks rowmore"><li data-i18n="feat.f7d1">Each receipt has its own number, in an unbroken sequence per business.</li><li data-i18n="feat.f7d2">Scanning the QR confirms the receipt, its number and its items.</li><li data-i18n="feat.f7d3">Cancelled receipts stay visible with who, when and why.</li><li data-i18n="feat.f7d4">Customers' phone numbers are masked on printed receipts.</li></ul>
 </details>
 <details class="row">
  <summary><span class="num">08</span><span class="rowtext"><span class="rowtitle" data-i18n="feat.f8">Secure by design</span><span class="rowsub" data-i18n="feat.f8t">Encrypted connections, approved devices only, roles that hide costs from cashiers, and a record of every action.</span></span><span class="plus" aria-hidden="true">+</span></summary>
@@ -438,7 +438,7 @@ summary{list-style:none}
    <ol class="steps6">
     <li class="step d1" data-i18n="a2.s1">Sent</li><li class="step d2" data-i18n="a2.s2">Received</li><li class="step d3" data-i18n="a2.s3">Preparing</li><li class="step d4" data-i18n="a2.s4">Ready</li><li class="step d5" data-i18n="a2.s5">Served</li><li class="step d6" data-i18n="a2.s6">Paid</li>
    </ol>
-   <p class="lead" data-i18n="a2.text">Then the receipt appears on the customer's own phone, with a “Check this receipt” QR code that proves it is genuine.</p>
+   <p class="lead" data-i18n="a2.text">Then the receipt appears on the customer's own phone, with a QR code that proves it is genuine.</p>
   </div>
   <div class="printer">
    <div class="slot" aria-hidden="true"></div>
@@ -512,7 +512,7 @@ summary{list-style:none}
 </details>
 <details class="cell">
  <summary><span class="num">04</span><h3 data-i18n="why.p4">Built here. Supported here.</h3><p data-i18n="why.p4t">Designed in Kigali, in your language, by a team that answers when you call.</p><span class="morel"><span data-i18n="feat.more">Learn more</span> <span class="plus" aria-hidden="true">+</span></span></summary>
- <ul class="ticks"><li data-i18n="why.p4d1">LFS speaks your language: Kinyarwanda, English, French and Swahili.</li><li data-i18n="why.p4d2">Mobile money, credit and the way Rwandan businesses really work, built in.</li><li data-i18n="why.p4d3">A local team for setup, training and support on WhatsApp.</li></ul>
+ <ul class="ticks"><li data-i18n="why.p4d1">LFS speaks English and French today; Kinyarwanda, Swahili and Chinese are coming.</li><li data-i18n="why.p4d2">Mobile money, credit and the way Rwandan businesses really work, built in.</li><li data-i18n="why.p4d3">A local team for setup, training and support on WhatsApp.</li></ul>
 </details>
   </div>
  </div>
@@ -550,7 +550,7 @@ summary{list-style:none}
   <div class="cells">
 <details class="cell">
  <summary><span class="num">01</span><h3 data-i18n="promise.q1">Offline-first engineering</h3><p data-i18n="promise.q1t">Built to work without internet from day one — not added as an afterthought.</p><span class="morel"><span data-i18n="feat.more">Learn more</span> <span class="plus" aria-hidden="true">+</span></span></summary>
- <ul class="ticks"><li data-i18n="promise.q1d1">The counter keeps selling during network cuts.</li><li data-i18n="promise.q1d2">Receipts print and stock updates even offline.</li><li data-i18n="promise.q1d3">Everything catches up automatically when the connection returns.</li></ul>
+ <ul class="ticks"><li data-i18n="promise.q1d1">The counter keeps selling during network cuts.</li><li data-i18n="promise.q1d2">Stock updates even offline; receipts follow the moment the connection returns when RRA must sign them.</li><li data-i18n="promise.q1d3">Everything catches up automatically when the connection returns.</li></ul>
 </details>
 <details class="cell">
  <summary><span class="num">02</span><h3 data-i18n="promise.q2">Your data stays yours</h3><p data-i18n="promise.q2t">Each business's information is kept separate, protected and safely stored.</p><span class="morel"><span data-i18n="feat.more">Learn more</span> <span class="plus" aria-hidden="true">+</span></span></summary>
@@ -722,7 +722,7 @@ fr:{
 "a2.s4":"Prête",
 "a2.s5":"Servie",
 "a2.s6":"Payée",
-"a2.text":"Puis le reçu apparaît sur le téléphone du client, avec un QR code « Vérifier ce reçu » qui prouve son authenticité.",
+"a2.text":"Puis le reçu apparaît sur le téléphone du client, avec un QR code qui prouve son authenticité.",
 "r.shop":"Boutique d'exemple",
 "r.head":"Kigali · Reçu",
 "r.i1":"Riz 5 kg × 2",
@@ -746,7 +746,7 @@ fr:{
 "why.p3d1":"Ventes, bénéfice et dettes en direct sur le téléphone du propriétaire.",
 "why.p3d2":"Approuvez crédit, remises et remboursements à distance en un clic.",
 "why.p3d3":"Toutes les succursales en une vue, avec des alertes quand on a besoin de vous.",
-"why.p4d1":"LFS parle votre langue : kinyarwanda, anglais, français et swahili.",
+"why.p4d1":"LFS parle anglais et français aujourd'hui ; le kinyarwanda, le swahili et le chinois arrivent.",
 "why.p4d2":"Mobile money, crédit et les vraies pratiques des entreprises rwandaises, intégrés.",
 "why.p4d3":"Une équipe locale pour l'installation, la formation et le support sur WhatsApp.",
 "eng.f1d1":"LATC Flow Suite : ventes, stock, crédit, boutique en ligne et rapports dans un seul système.",
@@ -762,7 +762,7 @@ fr:{
 "eng.f4d2":"Alertes sur les marges en baisse, les retards de paiement et les ruptures.",
 "eng.f4d3":"Vos données restent les vôtres : utilisées uniquement pour votre entreprise.",
 "promise.q1d1":"La caisse continue de vendre pendant les coupures réseau.",
-"promise.q1d2":"Les reçus s'impriment et le stock se met à jour, même hors ligne.",
+"promise.q1d2":"Le stock se met à jour même hors ligne ; les reçus que la RRA doit signer suivent dès le retour de la connexion.",
 "promise.q1d3":"Tout se rattrape automatiquement au retour de la connexion.",
 "promise.q2d1":"Les données de chaque entreprise sont séparées de toutes les autres.",
 "promise.q2d2":"Les coordonnées des clients sont masquées sur les reçus imprimés.",
@@ -800,7 +800,7 @@ fr:{
 "feat.f6d3":"Les commandes vont au bon poste : cuisine, bar ou café.",
 "feat.f6d4":"Le personnel reçoit une alerte sonore à chaque nouvelle commande.",
 "feat.f7d1":"Chaque reçu a son propre numéro, dans une suite continue par entreprise.",
-"feat.f7d2":"Le QR ouvre une page qui confirme le reçu, son numéro et ses articles.",
+"feat.f7d2":"Le QR confirme le reçu, son numéro et ses articles.",
 "feat.f7d3":"Les reçus annulés restent visibles avec qui, quand et pourquoi.",
 "feat.f7d4":"Les numéros de téléphone des clients sont masqués sur les reçus imprimés.",
 "feat.f8d1":"Toutes les connexions sont chiffrées (HTTPS).",
@@ -825,7 +825,7 @@ fr:{
 "feat.f6":"Commande depuis la table",
 "feat.f6t":"Le client scanne un QR code, commande et suit chaque étape en direct. Son reçu apparaît sur son propre téléphone.",
 "feat.f7":"Des reçus infalsifiables",
-"feat.f7t":"Chaque reçu porte un QR code « Vérifier ce reçu » que chacun peut scanner pour confirmer qu'il est authentique.",
+"feat.f7t":"Chaque reçu peut être vérifié : le QR code de la RRA sur les reçus EBM, ou notre QR code « Vérifier ce reçu » sur les autres.",
 "feat.f8":"Sécurisé dès la conception",
 "feat.f8t":"Connexions chiffrées, appareils approuvés uniquement, rôles qui cachent les coûts aux caissiers et trace de chaque action.",
 "try.tag":"Démo en direct",
