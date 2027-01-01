@@ -113,6 +113,8 @@ details.row{scroll-margin-top:96px}a.node{color:inherit;text-decoration:none;cur
 .marquee{display:flex;width:max-content;will-change:transform;font-size:clamp(36px,5.6vw,84px);line-height:1;animation:marquee 40s linear infinite}
 .marquee>span{display:flex;gap:40px;padding-right:40px;white-space:nowrap}
 .star{color:var(--green)}
+.marquee a.mq{color:inherit;text-decoration:none;cursor:pointer}.marquee a.mq.o{color:transparent}.marquee a.mq:hover,.marquee a.mq:focus-visible{color:var(--green);-webkit-text-stroke-color:var(--green);outline:none}
+.marqwrap:hover .marquee,.marqwrap:focus-within .marquee{animation-play-state:paused}
 
 /* sections */
 .sec{border-bottom:1px solid var(--line)}
@@ -347,7 +349,7 @@ summary{list-style:none}
  </div>
 </header>
 
-<div class="marqwrap anim" aria-hidden="true"><div class="marquee"><span><span data-i18n="m.sell">Sell</span><span class="star" aria-hidden="true">+</span><span class="o" data-i18n="m.stock">Stock</span><span class="star" aria-hidden="true">+</span><span data-i18n="m.credit">Credit</span><span class="star" aria-hidden="true">+</span><span class="o" data-i18n="m.market">Online market</span><span class="star" aria-hidden="true">+</span><span data-i18n="m.reports">Reports</span><span class="star" aria-hidden="true">+</span><span class="o" data-i18n="m.offline">Works offline</span><span class="star" aria-hidden="true">+</span></span><span><span data-i18n="m.sell">Sell</span><span class="star" aria-hidden="true">+</span><span class="o" data-i18n="m.stock">Stock</span><span class="star" aria-hidden="true">+</span><span data-i18n="m.credit">Credit</span><span class="star" aria-hidden="true">+</span><span class="o" data-i18n="m.market">Online market</span><span class="star" aria-hidden="true">+</span><span data-i18n="m.reports">Reports</span><span class="star" aria-hidden="true">+</span><span class="o" data-i18n="m.offline">Works offline</span><span class="star" aria-hidden="true">+</span></span></div></div>
+<div class="marqwrap anim" role="navigation" aria-label="What LFS does"><div class="marquee"><span><a href="#feat-online" class="mq" data-i18n="m.near">Find nearby</a><span class="star" aria-hidden="true">+</span><a href="#feat-online" class="mq o" data-i18n="m.found">Get found</a><span class="star" aria-hidden="true">+</span><a href="#feat-online" class="mq" data-i18n="m.social">Social media in one tap</a><span class="star" aria-hidden="true">+</span><a href="#feat-online" class="mq o" data-i18n="m.reels">Reels &amp; status</a><span class="star" aria-hidden="true">+</span><a href="#feat-sale" class="mq" data-i18n="m.time">Save time</a><span class="star" aria-hidden="true">+</span><a href="#lfs-features" class="mq o" data-i18n="m.all">Everything in one place</a><span class="star" aria-hidden="true">+</span><a href="#feat-table" class="mq" data-i18n="m.table">Order from the table</a><span class="star" aria-hidden="true">+</span><a href="#feat-sale" class="mq o" data-i18n="m.offline">Works offline</a><span class="star" aria-hidden="true">+</span></span><span aria-hidden="true"><a href="#feat-online" class="mq" data-i18n="m.near" tabindex="-1">Find nearby</a><span class="star" aria-hidden="true">+</span><a href="#feat-online" class="mq o" data-i18n="m.found" tabindex="-1">Get found</a><span class="star" aria-hidden="true">+</span><a href="#feat-online" class="mq" data-i18n="m.social" tabindex="-1">Social media in one tap</a><span class="star" aria-hidden="true">+</span><a href="#feat-online" class="mq o" data-i18n="m.reels" tabindex="-1">Reels &amp; status</a><span class="star" aria-hidden="true">+</span><a href="#feat-sale" class="mq" data-i18n="m.time" tabindex="-1">Save time</a><span class="star" aria-hidden="true">+</span><a href="#lfs-features" class="mq o" data-i18n="m.all" tabindex="-1">Everything in one place</a><span class="star" aria-hidden="true">+</span><a href="#feat-table" class="mq" data-i18n="m.table" tabindex="-1">Order from the table</a><span class="star" aria-hidden="true">+</span><a href="#feat-sale" class="mq o" data-i18n="m.offline" tabindex="-1">Works offline</a><span class="star" aria-hidden="true">+</span></span></div></div>
 
 <section id="products" class="sec">
  <div class="wrap">
@@ -415,11 +417,11 @@ summary{list-style:none}
  <summary><span class="num">05</span><span class="rowtext"><span class="rowtitle" data-i18n="feat.f5">A trusted online market</span><span class="rowsub" data-i18n="feat.f5t">Verified shops, real prices and live stock colours. Customers find shops and products near them and order for pickup or delivery.</span></span><span class="plus" aria-hidden="true">+</span></summary>
  <ul class="ticks rowmore"><li data-i18n="feat.f5d0">Your page fills itself from your products: no website to build.</li><li data-i18n="feat.f5d1">Every shop selling online is verified once with its registration documents.</li><li data-i18n="feat.f5d2">You choose which products and prices are public, and whether to show how many are left.</li><li data-i18n="feat.f5d3">Stock shows as a colour: green available, amber few left, red out.</li><li data-i18n="feat.f5d4">Post to Facebook, Instagram, TikTok, LinkedIn, Google and Telegram in one tap, and share to WhatsApp Status.</li><li data-i18n="feat.f5d5">And LFS's own business network: your feed, 24-hour status, short videos, likes, comments and chat with customers - for business only.</li></ul>
 </details>
-<details class="row">
+<details class="row" id="feat-table">
  <summary><span class="num">06</span><span class="rowtext"><span class="rowtitle" data-i18n="feat.f6">Order from the table</span><span class="rowsub" data-i18n="feat.f6t">Customers scan a QR code, order and follow every step live. Their receipt appears on their own phone.</span></span><span class="plus" aria-hidden="true">+</span></summary>
  <ul class="ticks rowmore"><li data-i18n="feat.f6d1">Steps shown live: sent, received, preparing, ready, served, paid.</li><li data-i18n="feat.f6d2">Call the waiter or ask for the bill from the phone.</li><li data-i18n="feat.f6d3">Orders go to the right station: kitchen, bar or coffee.</li><li data-i18n="feat.f6d4">Staff get a sound alert for every new order and request.</li></ul>
 </details>
-<details class="row">
+<details class="row" id="feat-receipts">
  <summary><span class="num">07</span><span class="rowtext"><span class="rowtitle" data-i18n="feat.f7">Receipts that can't be faked</span><span class="rowsub" data-i18n="feat.f7t">Every receipt can be checked: the RRA QR code on EBM receipts, or our "Check this receipt" QR code on the others.</span></span><span class="plus" aria-hidden="true">+</span></summary>
  <ul class="ticks rowmore"><li data-i18n="feat.f7d1">Each receipt has its own number, in an unbroken sequence per business.</li><li data-i18n="feat.f7d2">Scanning the QR confirms the receipt, its number and its items.</li><li data-i18n="feat.f7d3">Cancelled receipts stay visible with who, when and why.</li><li data-i18n="feat.f7d4">Customers' phone numbers are masked on printed receipts.</li></ul>
 </details>
@@ -694,6 +696,13 @@ rw:{
 fr:{
 "save.title":"Gagnez du temps.",
 "save.text":"Trouvez les produits, boutiques et hébergements proches, voyez ce qu'il y a dans les supermarchés, comparez les prix et servez-vous en un seul clic.",
+"m.near":"Trouver à proximité",
+"m.found":"Être trouvé",
+"m.social":"Réseaux sociaux en un clic",
+"m.reels":"Vidéos courtes et statut",
+"m.time":"Gagnez du temps",
+"m.all":"Tout en un seul endroit",
+"m.table":"Commande à table",
 "m.sell":"Vendre",
 "m.stock":"Stock",
 "m.credit":"Crédit",
