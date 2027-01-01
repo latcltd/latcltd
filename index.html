@@ -219,8 +219,14 @@ summary{list-style:none}
 /* about */
 .facts{flex:1 1 380px;min-width:0;margin:0}
 .facts div{padding:18px 0;border-top:1px solid var(--line)}
-.facts dt{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--dim)}
-.facts dd{margin:6px 0 0;font-size:17px}
+a.lk{color:inherit;text-decoration:none;cursor:pointer;display:block}
+a.dev.lk,a.chip.lk{transition:border-color .2s,color .2s}a.dev.lk:hover,a.dev.lk:focus-visible,a.chip.lk:hover,a.chip.lk:focus-visible{border-color:var(--green);outline:none}a.dev.lk:hover .devh,a.chip.lk:hover{color:var(--green)}
+.step a.lk{color:inherit}.step:hover{border-color:var(--green);color:var(--green)}
+a.rlink:hover .receipt,a.rlink:focus-visible .receipt{outline:2px solid var(--green);outline-offset:4px}
+.facts a.fact{padding:18px 0;border-top:1px solid var(--line)}.facts a.fact:hover .dd,.facts a.fact:focus-visible .dd{color:var(--green)}
+
+.facts .dt{display:block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--dim)}
+.facts .dd{display:block;margin:6px 0 0;font-size:17px}
 
 /* band + footer */
 .band{background:var(--panel)}
@@ -373,7 +379,7 @@ summary{list-style:none}
     <h3 class="h3" data-i18n="fleet.title">Fleet &amp; Telematics</h3>
     <p data-i18n="fleet.text">Connected-vehicle technology for safer roads and smarter fleets, built on our automotive research.</p>
     <ul class="ticks"><li data-i18n="fleet.t1">Live vehicle data</li><li data-i18n="fleet.t2">Vehicle diagnostics and road-safety insight</li><li data-i18n="fleet.t3">Fleet monitoring for African operators</li></ul>
-    <div class="cta"><span class="btn o" aria-disabled="true" data-i18n="fleet.cta">LATC Fleet · Coming soon</span></div>
+    <div class="cta"><a class="btn o" href="#contact" data-i18n="fleet.cta">LATC Fleet · Coming soon</a></div>
    </article>
   </div>
  </div>
@@ -383,11 +389,11 @@ summary{list-style:none}
  <div class="wrap">
   <h2 class="h2" id="a1h"><span data-i18n="a1.t1">One sale.</span><br><span class="g" data-i18n="a1.t2">Every screen.</span></h2>
   <div class="flow">
-   <div class="dev"><p class="eyebrow mute" data-i18n="a1.k1">Counter</p><p class="devh" data-i18n="a1.h1">Sale complete</p><p class="mute" data-i18n="a1.p1">One tick: saved on the device</p></div>
+   <a class="dev lk" href="#feat-sale"><p class="eyebrow mute" data-i18n="a1.k1">Counter</p><p class="devh" data-i18n="a1.h1">Sale complete</p><p class="mute" data-i18n="a1.p1">One tick: saved on the device</p></a>
    <div class="link" aria-hidden="true"><span class="travel"></span></div>
-   <div class="dev"><p class="eyebrow mute" data-i18n="a1.k2">Server</p><p class="devh blink" data-i18n="a1.h2">Two ticks</p><p class="mute" data-i18n="a1.p2">Safe on the server</p></div>
+   <a class="dev lk" href="#feat-secure"><p class="eyebrow mute" data-i18n="a1.k2">Server</p><p class="devh blink" data-i18n="a1.h2">Two ticks</p><p class="mute" data-i18n="a1.p2">Safe on the server</p></a>
    <div class="link" aria-hidden="true"><span class="travel d2"></span></div>
-   <div class="dev hot"><p class="eyebrow" data-i18n="a1.k3">Owner's phone</p><p class="devh blink d2" data-i18n="a1.h3">Live sales</p><p class="mute" data-i18n="a1.p3">Profit and debts, wherever you are</p></div>
+   <a class="dev hot lk" href="#try"><p class="eyebrow" data-i18n="a1.k3">Owner's phone</p><p class="devh blink d2" data-i18n="a1.h3">Live sales</p><p class="mute" data-i18n="a1.p3">Profit and debts, wherever you are</p></a>
   </div>
  </div>
 </section>
@@ -430,7 +436,7 @@ summary{list-style:none}
  <summary><span class="num">08</span><span class="rowtext"><span class="rowtitle" data-i18n="feat.f7">Receipts that can't be faked</span><span class="rowsub" data-i18n="feat.f7t">Every receipt can be checked: the RRA QR code on EBM receipts, or our "Check this receipt" QR code on the others.</span></span><span class="plus" aria-hidden="true">+</span></summary>
  <ul class="ticks rowmore"><li data-i18n="feat.f7d1">Each receipt has its own number, in an unbroken sequence per business.</li><li data-i18n="feat.f7d2">Scanning the QR confirms the receipt, its number and its items.</li><li data-i18n="feat.f7d3">Cancelled receipts stay visible with who, when and why.</li><li data-i18n="feat.f7d4">Customers' phone numbers are masked on printed receipts.</li></ul>
 </details>
-<details class="row">
+<details class="row" id="feat-secure">
  <summary><span class="num">09</span><span class="rowtext"><span class="rowtitle" data-i18n="feat.f8">Secure by design</span><span class="rowsub" data-i18n="feat.f8t">Encrypted connections, approved devices only, roles that hide costs from cashiers, and a record of every action.</span></span><span class="plus" aria-hidden="true">+</span></summary>
  <ul class="ticks rowmore"><li data-i18n="feat.f8d1">All connections are encrypted (HTTPS).</li><li data-i18n="feat.f8d2">A new device must be approved by the owner before it can sell.</li><li data-i18n="feat.f8d3">Each role sees only what it needs; refunds, discounts and credit need approval.</li><li data-i18n="feat.f8d4">Every important action is recorded; data handled under Rwanda's data protection law.</li></ul>
 </details>
@@ -443,13 +449,13 @@ summary{list-style:none}
   <div class="splittext">
    <h2 class="h2" id="a2h"><span data-i18n="feat.f6">Order from the table</span>.<br><span class="o" data-i18n="a2.t2">Follow every step live.</span></h2>
    <ol class="steps6">
-    <li class="step d1" data-i18n="a2.s1">Sent</li><li class="step d2" data-i18n="a2.s2">Received</li><li class="step d3" data-i18n="a2.s3">Preparing</li><li class="step d4" data-i18n="a2.s4">Ready</li><li class="step d5" data-i18n="a2.s5">Served</li><li class="step d6" data-i18n="a2.s6">Paid</li>
+    <li class="step d1"><a class="lk" href="#feat-table" data-i18n="a2.s1">Sent</a></li><li class="step d2"><a class="lk" href="#feat-table" data-i18n="a2.s2">Received</a></li><li class="step d3"><a class="lk" href="#feat-table" data-i18n="a2.s3">Preparing</a></li><li class="step d4"><a class="lk" href="#feat-table" data-i18n="a2.s4">Ready</a></li><li class="step d5"><a class="lk" href="#feat-table" data-i18n="a2.s5">Served</a></li><li class="step d6"><a class="lk" href="#feat-table" data-i18n="a2.s6">Paid</a></li>
    </ol>
    <p class="lead" data-i18n="a2.text">Then the receipt appears on the customer's own phone, with a QR code that proves it is genuine.</p>
   </div>
   <div class="printer">
    <div class="slot" aria-hidden="true"></div>
-   <figure class="receipt print">
+   <a class="lk rlink" href="#feat-receipts" aria-label="Receipts that can't be faked"><figure class="receipt print">
     <p class="rshop" data-i18n="r.shop">Sample shop</p>
     <p class="rhead" data-i18n="r.head">Kigali · Receipt</p>
     <div class="rline"><span data-i18n="r.i1">Rice 5 kg × 2</span><span>13,000</span></div>
@@ -459,7 +465,7 @@ summary{list-style:none}
     <div class="rqr"><span class="qr" aria-hidden="true"></span><span data-i18n="r.check">Check this receipt</span></div>
     <p class="rfoot" data-i18n="r.powered">Powered by LATC Flow Suite</p>
     <figcaption class="rfoot" data-i18n="r.ill">Illustration with sample items</figcaption>
-   </figure>
+   </figure></a>
   </div>
  </div>
 </section>
@@ -468,9 +474,9 @@ summary{list-style:none}
  <div class="wrap">
   <h2 class="h2" id="a3h"><span data-i18n="a3.t1">Buy it.</span><br><span class="o" data-i18n="a3.t2">Sell it. At once.</span></h2>
   <div class="belt">
-   <span class="chip" data-i18n="a3.sup">Supplier</span>
+   <a class="chip lk" href="#feat-stock" data-i18n="a3.sup">Supplier</a>
    <div class="track" aria-hidden="true"><span class="box"></span><span class="box d2"></span><span class="box d3"></span><span class="box d4"></span></div>
-   <span class="chip g" data-i18n="a3.shelf">Your shelf · ready to sell</span>
+   <a class="chip g lk" href="#feat-stock" data-i18n="a3.shelf">Your shelf · ready to sell</a>
   </div>
  </div>
 </section>
@@ -582,12 +588,12 @@ summary{list-style:none}
    <h2 class="h2" data-i18n="about.title">Engineering excellence with an African vision.</h2>
    <p class="lead" data-i18n="about.text">Luxury Africa Technology Center Ltd is a Rwanda-based technology company. We design business software and automotive electronics — embedded systems, telematics and data intelligence — built for long-term value across Africa.</p>
   </div>
-  <dl class="facts">
-   <div><dt data-i18n="about.k1">Company</dt><dd data-i18n="about.v1">Registered with the Rwanda Development Board, 2026</dd></div>
-   <div><dt data-i18n="about.k2">Focus</dt><dd data-i18n="about.v2">Business software · Embedded systems · Telematics · R&amp;D</dd></div>
-   <div><dt data-i18n="about.k3">Location</dt><dd data-i18n="about.v3">Kicukiro District, Kigali, Rwanda</dd></div>
-   <div><dt data-i18n="about.k5">Partnerships</dt><dd data-i18n="about.v5">Open to manufacturers, distributors, investors and institutions</dd></div>
-  </dl>
+  <div class="facts">
+   <a class="lk fact" href="#products"><span class="dt" data-i18n="about.k1">Company</span><span class="dd" data-i18n="about.v1">Registered with the Rwanda Development Board, 2026</span></a>
+   <a class="lk fact" href="#engineering"><span class="dt" data-i18n="about.k2">Focus</span><span class="dd" data-i18n="about.v2">Business software · Embedded systems · Telematics · R&amp;D</span></a>
+   <a class="lk fact" href="#contact"><span class="dt" data-i18n="about.k3">Location</span><span class="dd" data-i18n="about.v3">Kicukiro District, Kigali, Rwanda</span></a>
+   <a class="lk fact" href="#contact"><span class="dt" data-i18n="about.k5">Partnerships</span><span class="dd" data-i18n="about.v5">Open to manufacturers, distributors, investors and institutions</span></a>
+  </div>
  </div>
 </section>
 
